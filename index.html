@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f6ef"><title>Тихая лавка · До встречи, малыш</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<a class="skip" href="#catalog" id="skip"></a>
+<header><div class="top wrap">
+  <a class="brand" href="#home"><i class="flower" aria-hidden="true">✿</i><span id="brand"></span></a>
+  <div class="navigation"><span class="place" id="place"></span><button id="lang" type="button"></button><button class="outline" id="openList" type="button"></button></div>
+</div></header>
+<main id="home" class="wrap">
+<div class="room-heading"><h1 id="roomTitle"></h1><p id="roomNote"></p></div>
+<section class="studio"><div class="viewer">
+<button id="mode"></button><canvas id="world"></canvas><p id="fallback" hidden></p>
+<div id="controls"><button data-control="left">↶</button><button data-control="right">↷</button><button data-control="out">−</button><button data-control="in">+</button><button data-control="reset">⛶</button></div>
+<div id="hint"></div></div>
+<aside><h2 id="guideRoom"></h2><div class="counts"><span id="counter"></span><span id="percent"></span></div><progress id="progress" value="0" max="66" aria-labelledby="counter"></progress>
+<select id="zone"></select><div id="inventory"></div><div id="inventoryHint"></div></aside></section>
+<a href="#home" id="backRoom" hidden></a>
+<section id="catalog" aria-labelledby="catalogTitle"><div class="catalog-head"><h2 id="catalogTitle"></h2><span id="meta"></span></div><nav id="departments" aria-label="Разделы каталога"></nav>
+<div class="section-banner"><div><h2 id="sectionTitle"></h2><p id="sectionDescription"></p></div><span id="sectionIcon" aria-hidden="true"></span></div>
+<div id="priorities" class="filters"></div><nav id="jump"></nav>
+<div id="items"></div></section>
+<footer><span id="footTitle"></span><p id="footText"></p><a id="localStores" href="https://www.detmir.ru/shops/saint-petersburg/" target="_blank" rel="noopener"></a><br><a id="sleepGuide" href="https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/A-Parents-Guide-to-Safe-Sleep.aspx" target="_blank" rel="noopener"></a><br><a id="careGuide" href="https://www.nhs.uk/baby/first-aid-and-safety/safety/baby-and-toddler-safety/" target="_blank" rel="noopener"></a></footer>
+</main>
+<dialog id="list" aria-labelledby="listTitle"><div class="dialog-top"><h2 id="listTitle"></h2><button class="round" type="button" id="closeList">×</button></div><div id="listRows"></div><div id="summary"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div><noscript>Для сравнения товаров включите JavaScript. Enable JavaScript to compare products.</noscript>
+<script src="catalog.js"></script><script src="offers.js"></script><script src="room.js"></script><script src="links.js"></script><script src="tracker.js"></script><script src="app.js"></script>
+</body></html>

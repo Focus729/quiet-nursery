@@ -1,0 +1,7 @@
+images/
+node_modules/
+*.pdf
+*.jpg
+*.webp
+*.png
+.env*
