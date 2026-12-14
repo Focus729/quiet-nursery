@@ -4,7 +4,7 @@ const storageKey = "quiet-nursery-v1";
 const symbols = ["☀","☾","✿","≈","❀","❋"];
 let language = 0;
 let selected = {};
-let department = departments[0][0];
+let department = sectionKey;
 let priority = "all";
 let storageFailed = false;
 let toastTimer;
@@ -116,7 +116,7 @@ function render() {
 }
 $("departments").addEventListener("click",event=>{
   const button=event.target.closest("[data-dept]");
-  if(button) {showDepartment(button.dataset.dept); document.querySelector('[data-dept="'+department+'"]').focus({preventScroll:true});}
+  if(button) {showDepartment(button.dataset.dept);switchScene(department,true); document.querySelector('[data-dept="'+department+'"]').focus({preventScroll:true});}
 });
 $("items").addEventListener("click",event=>{const b=event.target.closest("[data-pick]"); if(b) pick(b.dataset.pick);});
 $("priorities").addEventListener("click",event=>{

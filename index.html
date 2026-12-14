@@ -2,6 +2,7 @@
 <html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f8f6ef"><title>Тихая лавка · До встречи, малыш</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='27' font-size='28' fill='%23bd7350'%3E✿%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head><body>
 <a class="skip" href="#catalog" id="skip"></a>
@@ -11,12 +12,13 @@
 </div></header>
 <main id="home" class="wrap">
 <div class="room-heading"><h1 id="roomTitle"></h1><p id="roomNote"></p></div>
+<nav id="zones"></nav>
 <section class="studio"><div class="viewer">
 <button id="mode"></button><canvas id="world"></canvas><p id="fallback" hidden></p>
 <div id="controls"><button data-control="left">↶</button><button data-control="right">↷</button><button data-control="out">−</button><button data-control="in">+</button><button data-control="reset">⛶</button></div>
 <div id="hint"></div></div>
 <aside><h2 id="guideRoom"></h2><div class="counts"><span id="counter"></span><span id="percent"></span></div><progress id="progress" value="0" max="66" aria-labelledby="counter"></progress>
-<select id="zone"></select><div id="inventory"></div><div id="inventoryHint"></div></aside></section>
+<div id="sectionCount"></div><div id="inventory"></div><div id="inventoryHint"></div></aside></section>
 <a href="#home" id="backRoom" hidden></a>
 <section id="catalog" aria-labelledby="catalogTitle"><div class="catalog-head"><h2 id="catalogTitle"></h2><span id="meta"></span></div><nav id="departments" aria-label="Разделы каталога"></nav>
 <div class="section-banner"><div><h2 id="sectionTitle"></h2><p id="sectionDescription"></p></div><span id="sectionIcon" aria-hidden="true"></span></div>
